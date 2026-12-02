@@ -1,0 +1,5 @@
+-r requirements-core.txt
+# Optional protocol-level email authentication checks.
+dkimpy>=1.1.8
+pyspf>=2.0.14
+publicsuffix2>=2.20191221

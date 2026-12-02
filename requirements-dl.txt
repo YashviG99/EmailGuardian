@@ -1,0 +1,8 @@
+-r requirements-core.txt
+# Optional heavyweight training/inference dependencies. Install only when training DL models.
+tensorflow>=2.16,<2.21
+torch>=2.4
+transformers>=4.45,<5
+datasets>=2.20
+scipy>=1.13
+accelerate>=1.0

@@ -1,0 +1,17 @@
+# Python 3.11–3.13 compatible core API/runtime dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pandas==2.2.3
+numpy>=1.26,<3
+beautifulsoup4==4.12.3
+scikit-learn==1.8.0
+pydantic==2.10.6
+httpx>=0.27,<1
+SQLAlchemy>=2.0,<3
+alembic>=1.14,<2
+psycopg[binary]>=3.2,<4
+celery>=5.4,<6
+redis>=6.1,<7
+dnspython>=2.7,<3
+python-dotenv>=1,<2

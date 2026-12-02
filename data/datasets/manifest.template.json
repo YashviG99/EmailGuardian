@@ -1,0 +1,15 @@
+{
+  "dataset_name": "",
+  "source_url": "",
+  "record_version": "",
+  "downloaded_at_utc": "",
+  "license_identifier": "",
+  "license_text_reviewed_by": "",
+  "citation": "",
+  "sha256": "",
+  "contains_real_personal_data": true,
+  "synthetic_records_separated": false,
+  "label_mapping": {"malicious": 0, "legitimate": 1},
+  "campaign_or_time_metadata": "",
+  "notes": "Do not use until source rights and privacy restrictions are reviewed."
+}

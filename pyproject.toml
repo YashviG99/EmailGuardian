@@ -1,0 +1,25 @@
+[project]
+name = "emailguardian-ai"
+version = "3.0.0"
+description = "Explainable, context-aware email threat investigation platform"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "fastapi==0.115.6", "uvicorn[standard]==0.34.0", "python-multipart==0.0.20",
+  "pandas==2.2.3", "numpy>=1.26,<3", "beautifulsoup4==4.12.3",
+  "scikit-learn==1.8.0", "pydantic==2.10.6", "httpx>=0.27,<1",
+  "SQLAlchemy>=2.0,<3", "alembic>=1.14,<2", "psycopg[binary]>=3.2,<4",
+  "celery>=5.4,<6", "redis>=6.1,<7", "dnspython>=2.7,<3", "python-dotenv>=1,<2"
+]
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "ruff>=0.6"]
+legacy = ["streamlit>=1.37.1", "joblib>=1.4"]
+dl = ["tensorflow>=2.16,<2.21", "transformers>=4.45,<5", "torch>=2.4", "datasets>=2.20", "scipy>=1.13", "accelerate>=1.0"]
+xai = ["shap>=0.46", "lime>=0.2.0.1"]
+security = ["dkimpy>=1.1.8", "pyspf>=2.0.14", "publicsuffix2>=2.20191221"]
+qr = ["opencv-python-headless>=4.10", "Pillow>=10,<13"]
+ml-extra = ["xgboost>=2.1", "lightgbm>=4.5,<5"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[tool.ruff]
+line-length = 100

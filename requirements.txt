@@ -1,0 +1,5 @@
+-r requirements-core.txt
+# Legacy Streamlit interface and local testing
+streamlit>=1.37.1
+joblib>=1.4
+pytest>=8
